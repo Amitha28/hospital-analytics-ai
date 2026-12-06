@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.DS_Store
+data/raw/*.csv
+data/hospital.db
+models/*.joblib
+models/metrics.json
